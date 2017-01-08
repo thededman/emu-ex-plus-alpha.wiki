@@ -14,19 +14,21 @@ Once you have Xcode installed, open a terminal, run xcode-select --install, and 
 
 Install MacPort per the instruction from MacPorts I will not cover here. Open Terminal, and sudo port selfupdate let this complete.
 Now type sudo port install coreutils libtool pkgconfig gnutar autoconf  this will take a few minutes. This is need to complete the compile.
-
 The following make variables are used by the build system:
-     IMAGINE_PATH : Required, no default
+IMAGINE_PATH : Required, no default
 ---
 Step 1: Open up a Terminal window (this is in your Applications/Utilities folder by default)
 
 Step 2: Enter the follow commands: touch ~/. profile; open ~/. Profile
 
-Step 3: Add the following line to the end of the file adding whatever additional directory you want in your path:	**export  IMAGINE_PATH=/users/YOURNAME/Desktop/emu-ex-plus-alpha/imagine **
+Step 3: Add the following line to the end of the file adding whatever additional directory you want in your path
+export  IMAGINE_PATH=/users/YOURNAME/Desktop/emu-ex-plus-alpha/imagine
 ‘I used my desktop when building for ease of access you change your path location to the where the project is saved.’
+
 ![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig1.png)
 
 Step 4: Close and save the .profile
+
 Step 5:  Close terminal and reopen.
 
 **2. Dependencies**
