@@ -16,21 +16,20 @@ Install MacPort per the instruction from MacPorts I will not cover here. Open Te
 Now type sudo port install coreutils libtool pkgconfig gnutar autoconf  this will take a few minutes. This is need to complete the compile.
 
 The following make variables are used by the build system:
-**IMAGINE_PATH : Required, no default**
+     IMAGINE_PATH : Required, no default
 ---
 Step 1: Open up a Terminal window (this is in your Applications/Utilities folder by default)
 
 Step 2: Enter the follow commands: touch ~/. profile; open ~/. Profile
 
-Step 3: Add the following line to the end of the file adding whatever additional directory you want in your path:	export  IMAGINE_PATH=/users/YOURNAME/Desktop/emu-ex-plus-alpha/imagine 
+Step 3: Add the following line to the end of the file adding whatever additional directory you want in your path:	**export  IMAGINE_PATH=/users/YOURNAME/Desktop/emu-ex-plus-alpha/imagine **
 ‘I used my desktop when building for ease of access you change your path location to the where the project is saved.’
-![Fig1](https://goo.gl/photos/ftZb1tzqE4kSCjzu8)
+![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig1.png)
 
 Step 4: Close and save the .profile
-
 Step 5:  Close terminal and reopen.
 
-2. Dependencies
+**2. Dependencies**
 -----------------------------
 For ports that need linking to additional static libraries (currently all except a stock Linux build), change to the "imagine/bundle/all" directory and run the specific bash script for the port to build the needed packages. 
 bash makeAll-ios.sh install TAR=gnutar
