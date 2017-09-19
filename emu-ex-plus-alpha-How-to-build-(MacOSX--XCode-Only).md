@@ -1,4 +1,4 @@
-1. Tools and Environment Setup
+**1. Tools and Environment Setup**
 ---
 You need the following basic tools to start building Imagine.MacOS X: Xcode 9 or newer, MacPorts (http://www.macports.org)
 
@@ -24,7 +24,7 @@ Step 4: Close and save the .profile
 
 Step 5:  Close terminal and reopen.
 
-2. Dependencies
+**2. Dependencies**
 ---
 For ports that need linking to additional static libraries (currently all except a stock Linux build), change to the "imagine/bundle/all" directory and run the specific bash script for the port to build the needed packages. 
 bash makeAll-ios.sh install TAR=gnutar
