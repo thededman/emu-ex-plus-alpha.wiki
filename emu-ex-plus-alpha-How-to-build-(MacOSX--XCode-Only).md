@@ -1,6 +1,6 @@
 1. Tools and Environment Setup
 ---
-You need the following basic tools to start building Imagine.MacOS X: Xcode 8 or newer, MacPorts (http://www.macports.org)
+You need the following basic tools to start building Imagine.MacOS X: Xcode 9 or newer, MacPorts (http://www.macports.org)
 
 Install Xcode on OS X 10.9 or Later
 Download the latest version of Xcode from the Apple developer website or get it using the Mac App Store.
