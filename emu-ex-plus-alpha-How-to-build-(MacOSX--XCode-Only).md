@@ -41,7 +41,7 @@ autogen --writable write_read_test.def
 make[1]: autogen: No such file or directory
 make[1]: *** [write_read_test.c] Error 1
 
-3. Building Imagine Framework
+**3. Building Imagine Framework**
 ---
 Still in terminal in the same folder you were in for compiling IMAGINE ENGINE run this
 **make -f $IMAGINE_PATH/ios-release.mk install V=1 -j4**
@@ -51,7 +51,7 @@ I run this twice to be sure of proper install, you will see this in the terminal
 Installing lib & headers to /Users/YOURNAME/imagine-sdk/ios-arm64
 Installing lib & headers to /Users/YOURNAME/imagine-sdk/ios-armv7 *Don't care if this one fails. This for old iPads and iPhone 4.
 
-4. Building EmuFramework
+**4. Building EmuFramework**
 ---
 In terminal change directory to emu-ex-plus-alpha\EmuFramework
 
@@ -60,7 +60,7 @@ In terminal change directory to emu-ex-plus-alpha\EmuFramework
 
 run this after building - **make -f ios-release.mk install V=1 -j4** This build the emuframework and install in the IMAGINE-SDK folder.
 
-5. Building the Emulators
+**5. Building the Emulators**
 ---
 Change to the directory of the emulator you want to build. For this example- I will NES.EMU
 In this directory type:
