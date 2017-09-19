@@ -58,7 +58,7 @@ In terminal change directory to emu-ex-plus-alpha\EmuFramework
 **make -f ios-release.mk V=1 -j4** 
 *run this a few time to ensure no errors. *Again I need to running from a Virtual Mac OS X.  May not happen on real mac.
 
-This build the emuframework and install in the IMAGINE-SDK folder.
+run this after building - **make -f ios-release.mk install V=1 -j4** This build the emuframework and install in the IMAGINE-SDK folder.
 
 5. Building the Emulators
 ---
