@@ -93,13 +93,13 @@ Open the NES.EMU folder. This the framework for the NES.EMU
 
 ![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig4.png)
 
-This is where we will copy the INFO.plist and INFO.txt and the NESEMU-ARM64 from the target/ios-release.
+This is where we will copy the INFO.plist and INFO.txt and the **NESEMU-ARM64**from the target/ios-release.
 Get in to the bin folder. Notice the file name of the emulator EMULATORNAME-ARM64. This will not do.
 Click on the executable, and press ENTER. Rename EMUMATORNAME only. Copy the execute to skeleton project.
 
 ![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig5.png)
 
-Let's go back on level in the skeleton framework and open the Xcode Project.
+Let's go back on level in the skeleton framework and open the Xcode Project.  iOS 11 you need to be sure your copying the emulator with the ARM64 then remaming to emulator name like **NESEMU-ARM64** to **NESEMU** This is the 64bit version that will work on iOS 11
 
 ![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig6.png)
 
