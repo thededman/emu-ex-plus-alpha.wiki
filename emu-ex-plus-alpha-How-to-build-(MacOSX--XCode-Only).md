@@ -116,14 +116,14 @@ In a few moments the emulator you have compiled will launch. To ensure a proper 
 
 ![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig9.png)
 
-If you see DATA/Application/UNIQUE IDENTIFIER/Documents then we can sideload ROMS.
+**Roms should be uploaded with iTunes or something else (iMazing, iFunBox) in the Documents folder.**
+**DO NOT ASK FOR ROMS**
 
+Once install on the selected emulator then ROMS will show up,
 
 ![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig10.png)
 
-These instruction are based off of a fixed forked version for iOS. 
-<https://github.com/palla89/emu-ex-plus-alpha> 
-A lot went it to correcting this so copy this code for working build.
+These instruction are based off of a fixed forked version for iOS. <https://github.com/palla89/emu-ex-plus-alpha> 
 
 Hope this helps you, as if helps me as well. 
 
