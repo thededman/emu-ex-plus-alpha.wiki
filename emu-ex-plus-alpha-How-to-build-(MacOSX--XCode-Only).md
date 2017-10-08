@@ -119,13 +119,14 @@ In a few moments the emulator you have compiled will launch. To ensure a proper 
 If you see DATA/Application/UNIQUE IDENTIFIER/Documents then we can sideload ROMS.
 
 
-If you this then need to build older version. The later release is not working. Just yet.
-
 ![](https://github.com/thededman/emu-ex-plus-alpha/blob/master/fig10.png)
 
-These instruction are based off of **Version 1.5.29** 
-https://github.com/Rakashazi/emu-ex-plus-alpha/tree/8d12806fb939bf57035964c3322f6c714578649c
+These instruction are based off of a fixed forked version for iOS. 
+<https://github.com/palla89/emu-ex-plus-alpha> 
+A lot went it to correcting this so copy this code for working build.
 
-Hope this helps you, as if helps me as well. **DO NOT ASK FOR COMPILED IPA'S OR DEB FILES** The compiling the project is all in fun!
+Hope this helps you, as if helps me as well. 
+
+**DO NOT ASK FOR COMPILED IPA'S OR DEB FILES** The compiling the project is all in fun!
 
 If I made any mistakes or need to change let me know. 
